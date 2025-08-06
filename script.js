@@ -187,6 +187,8 @@ console.log(oppdatertString("javascript er vanskelig")); //"Javascript er gøy"
 console.log(oppdatertString("det er vanskelig å bruke metoder")); //"Det er gøy å bruke metoder"
 console.log(oppdatertString("vanskelig")); //"Gøy"
 
+// testing
+
 
 
 /******************************************************************************
