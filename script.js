@@ -52,15 +52,15 @@ Eksempel: "Dette er kult" skal returnere "DETTE ER KULT!"
 ******************************************************************************/
 
 // Skriv koden for oppgave 2 her
-
+//parameteren banner er bare en placeholder for en string. for moros skyld for og teste ut funksjonen.
 // function storBokstaver(banner) { 
-//     return banner.toUpperCase() + "!";
-// }   // toUpperCase() konverterer til store bokstaver og + "!" legger til upropstegn på slutten.
+//     return banner.toUpperCase() + " !";
+// } // toUpperCase() konverterer til store bokstaver og + " !" legger til upropstegn på slutten med ett mellomrom etter ordet.
 
 const storBokstaver = tekst => `${tekst.toUpperCase()}!`;
 
-console.log(storBokstaver("dette er en kul tekst")); // "DETTE ER EN KUL TEKST!"
-console.log(storBokstaver("dette er ett utropstegn")); // "DETTE ER ETT UTROPSTEGN!"
+console.log(storBokstaver("dette er en kul tekst")); // "DETTE ER EN KUL TEKST !"
+console.log(storBokstaver("dette er ett utropstegn")); // "DETTE ER ETT UTROPSTEGN !"
 
 /******************************************************************************
 3.
@@ -86,7 +86,7 @@ Hvis ingen timeverdi mottas, skal funksjonen returnere en feilmelding.
 
 // Skriv koden for oppgave 3 her
 
-// function hilsNavnOgTid(navn, time) {
+// function navnOgTid(navn, time) {
 //     if (typeof time !== 'number') { // Sjekker om "time" er et tall
 //         return "Feil: Ingen timeverdi mottatt";
 //     } if (time < 0 || time > 23) { // Sjekker om "time" er utenfor gyldig område
